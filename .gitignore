@@ -1,0 +1,6 @@
+# Cargo build output
+/target
+
+# compiled artifacts
+*.exe
+*.pdb
